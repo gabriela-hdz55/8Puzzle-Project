@@ -1,0 +1,119 @@
+Error: invalid command: delete
+Error: solve command requires DFS or BFS
+Puzzle is empty
+Error: invalid state
+Error: invalid command: setState 1 2 3 4 5 6 7 0
+Error: invalid command: setState
+1 2 3
+4   5
+6 7 8
+------------
+1 2 3
+  4 5
+6 7 8
+------------
+1 2 3
+4   5
+6 7 8
+------------
+1   3
+4 2 5
+6 7 8
+------------
+1 2 3
+4   5
+6 7 8
+------------
+1   3
+4 2 5
+6 7 8
+------------
+Error: invalid move
+1   3
+4 2 5
+6 7 8
+------------
+Error: invalid direction: forward
+1 2 3
+4   5
+6 7 8
+------------
+Error: invalid command: scrambleState
+Making 20 random moves...
+Error: invalid move
+Error: invalid move
+Error: invalid move
+Error: invalid move
+1 2 3
+6 4 5
+  7 8
+------------
+Nodes created during search: 1
+Solution length: 0
+Effective Branching Factor: 1.00
+Move sequence:
+Nodes created during search: 1
+Solution length: 0
+Effective Branching Factor: 1.00
+Move sequence:
+Nodes created during search: 3
+Solution length: 1
+Effective Branching Factor: 1.00
+Move sequence:
+move right
+Nodes created during search: 3
+Solution length: 1
+Effective Branching Factor: 1.00
+Move sequence:
+move right
+Nodes created during search: 7
+Solution length: 2
+Effective Branching Factor: 1.00
+Move sequence:
+move down
+move right
+Nodes created during search: 16
+Solution length: 2
+Effective Branching Factor: 1.00
+Move sequence:
+move down
+move right
+Error: maxnodes limit (1000) reached
+Nodes created during search: 20
+Solution length: 3
+Effective Branching Factor: 1.00
+Move sequence:
+move right
+move down
+move right
+3
+3
+Nodes created during search: 10
+Solution length: 4
+Effective Branching Factor: 1.40
+Move sequence:
+move right
+move down
+move down
+move right
+Nodes created during search: 10
+Solution length: 4
+Effective Branching Factor: 1.40
+Move sequence:
+move right
+move down
+move down
+move right
+Nodes created during search: 7
+Solution length: 2
+Effective Branching Factor: 1.00
+Move sequence:
+move down
+move right
+Nodes created during search: 7
+Solution length: 2
+Effective Branching Factor: 1.00
+Move sequence:
+move down
+move right
+Exiting...

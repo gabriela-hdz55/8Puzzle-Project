@@ -1,6 +1,7 @@
 8 Puzzle project
 
-This program simulates a puzzle with shifting tiles to eventually achieve a goal state.
+Solving the classic 8-Puzzle using AI search algorithms like BFS, DFS, and A*.
+Includes heuristic-based approaches and performance analysis of each algorithm.
 
 Requirements
 
